@@ -1,4 +1,4 @@
-Welcome to the Calculator wiki!
+Welcome to the Calculator wiki!（保存后居然看起来这么乱，看来我需要先去学习下wiki的使用方法了，恩。。然后我再回来继续完善...)
 
 一、概述
     该项目可以解析算术表达式得到运算结果，例如：new Calculator.calculate("|5-10|")返回double类型的5('|'为绝对值符号）。本项目支持20+个运算符，基本上在计算器中能看到的运算符都包含了，如果大家有什么新的运算符想要加入，欢迎提出建议～
